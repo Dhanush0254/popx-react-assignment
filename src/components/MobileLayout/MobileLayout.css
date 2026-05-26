@@ -1,0 +1,60 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f6f7fb, #ebeefe);
+  padding: 20px;
+}
+
+.phone {
+  width: 375px;
+  min-height: 812px;
+  max-height: 90vh;
+  background: #ffffff;
+  border-radius: 35px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hide scrollbar but keep scrolling */
+.phone::-webkit-scrollbar {
+  display: none;
+}
+
+.phone {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tablet — slightly larger frame */
+@media (min-width: 421px) and (max-width: 768px) {
+  .phone {
+    width: 100%;
+    max-width: 420px;
+    min-height: 0;
+    height: auto;
+    min-height: 90vh;
+  }
+}
+
+/* Mobile — full screen, no frame */
+@media (max-width: 420px) {
+  .wrapper {
+    padding: 0;
+    align-items: stretch;
+    background: #ffffff;
+  }
+
+  .phone {
+    width: 100%;
+    min-height: 100vh;
+    max-height: none;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}

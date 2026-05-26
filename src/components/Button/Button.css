@@ -1,0 +1,46 @@
+.btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+  text-align: center;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Primary: solid purple */
+.btn-primary {
+  background: #6c25ff;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(108, 37, 255, 0.35);
+}
+
+.btn-primary:hover:not(:disabled) {
+  box-shadow: 0 6px 20px rgba(108, 37, 255, 0.45);
+}
+
+/* Secondary: outlined */
+.btn-secondary {
+  background: transparent;
+  color: #6c25ff;
+  border: 1.5px solid #e0d4ff;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #f5f0ff;
+}
+
+/* Spacing between stacked buttons */
+.btn + .btn {
+  margin-top: 12px;
+}
